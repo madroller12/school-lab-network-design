@@ -1,20 +1,41 @@
-# Sistemi e Reti - Classroom 3D Model Website
+# Classroom Network Design & 3D Interactive Planner
 
-This is a school group project developed by a team of 4 students for the "Sistemi e Reti" course. The main goal of the project was to create a 3D model of a classroom and embed it into a functional web page.
+A web-based interactive project featuring a 3D structural model and network infrastructure layout for a computer system engineering laboratory. Developed as an academic project for the Systems and Networks course.
 
-## Description
-The project consists of a simple website that integrates a 3D model of a classroom environment. Users can view and interact with the model directly in the web browser. The layout is designed using basic web technologies to ensure the embedded asset displays correctly.
+## Overview
 
-## Repository Structure
-- `index.html` — Main webpage structure.
-- `style.css` — Basic styling and layout positioning.
-- Assets — Folder containing the 3D model files or integration scripts.
+This application showcases the physical and logical network architecture for a high-school computer laboratory. It includes an embedded interactive 3D environment, technical documentation regarding cabling infrastructure, Cisco Packet Tracer network simulation topologies, and an initial hardware deployment budget estimate.
+
+## Key Features
+
+- **Interactive 3D Classroom View:** Embedded HomeByMe 3D model allowing 360-degree exploration of the computer lab environment.
+- **Network Cabling Analysis:** Detailed overview of Ethernet (Cat 5e/Cat 6), HDMI, and power cable distribution.
+- **Network Architecture Specifications:** Segmentation guidelines including VLAN partitioning, Cisco Layer 2/3 switching, and wireless access points.
+- **Budgeting & Cost Estimation:** Detailed cost breakdown table for hardware deployment and room infrastructure.
+- **Responsive Layout:** CSS-based UI designed for clean navigation across different screen resolutions.
 
 ## Tech Stack
-- HTML5
-- CSS3
-- JavaScript (for model integration/embedding)
 
-## How to Run Locally
-1. Clone or download this repository to your computer.
-2. Open the `index.html` file in any modern web browser.
+- **HTML5:** Semantic markup structure (`header`, `nav`, `main`, `section`, `table`, `footer`).
+- **CSS3:** Custom styles, flexbox layout positioning, and responsive container styling.
+- **Embedded Web APIs:** iFrame integration for 3D model visualization.
+
+## Setup and Local Execution
+- Clone or download the repository.
+- Open index.html in any web browser with an active internet connection (required to render the embedded 3D model iframe).
+
+## Project Structure
+
+```text
+├── css/
+│   └── styles.css          # Centralized global stylesheet
+├── img/
+│   ├── AulaPT.jpg          # Cisco Packet Tracer network topology screenshot
+│   └── cabbelaggio.png     # Wiring and cabling diagram
+├── pages/
+│   ├── cables.html         # Network cabling & architecture breakdown
+│   ├── conclusions.html    # Final project summary & evaluation
+│   ├── contatti.html       # Development team contacts
+│   └── preventivo.html     # Infrastructure cost estimation table
+├── index.html              # Main landing page with 3D planner view
+└── README.md               # Project documentation
