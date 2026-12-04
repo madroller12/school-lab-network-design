@@ -1,6 +1,10 @@
 # Classroom Network Design & 3D Interactive Planner
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge)](https://madroller12.github.io/school-lab-network-design/)
+
 A web-based interactive project featuring a 3D structural model and network infrastructure layout for a computer system engineering laboratory. Developed as an academic project for the Systems and Networks course.
+
+🔗 **Live Preview:** [https://madroller12.github.io/school-lab-network-design/](https://madroller12.github.io/school-lab-network-design/)
 
 ## Overview
 
@@ -21,8 +25,9 @@ This application showcases the physical and logical network architecture for a h
 - **Embedded Web APIs:** iFrame integration for 3D model visualization.
 
 ## Setup and Local Execution
-- Clone or download the repository.
-- Open index.html in any web browser with an active internet connection (required to render the embedded 3D model iframe).
+
+1. Clone or download the repository.
+2. Open `index.html` in any web browser with an active internet connection (required to render the embedded 3D model iframe).
 
 ## Project Structure
 
